@@ -25,6 +25,8 @@ else
   gem "sqlite3", ">= 2.1"
 end
 
+gem "capybara", github: "teamcapybara/capybara"
+
 gemspec
 
 # Use a local Gemfile to include development dependencies that might not be
